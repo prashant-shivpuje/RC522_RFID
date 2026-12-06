@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/030f2d62-3c28-4bca-b5c4-ac19ee891424
+
 
 **RC522 RFID Card Reader with STM32F103**
 
@@ -77,5 +77,5 @@ Author :
 Prashant Shivpuje
 
 ![My project](Setup.jpeg)
-## Demo
-[▶ Watch the demo video](STM32_RFID-RC522.mp4)
+https://github.com/user-attachments/assets/030f2d62-3c28-4bca-b5c4-ac19ee891424
+
