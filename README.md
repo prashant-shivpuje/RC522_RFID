@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/030f2d62-3c28-4bca-b5c4-ac19ee891424
+
 **RC522 RFID Card Reader with STM32F103**
 
 An RFID card reader built on an STM32F103C8T6 (Blue Pill) and an MFRC522 (RC522) module. The RC522 driver is written from scratch in Embedded C using the STM32 HAL library, with direct register read/write over SPI.
