@@ -73,3 +73,5 @@ Author :
 Prashant Shivpuje
 
 ![My project](Setup.jpeg)
+## Demo
+[▶ Watch the demo video](STM32_RFID-RC522.mp4)
