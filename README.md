@@ -72,4 +72,4 @@ Read and write MIFARE data blocks with authentication
 Author :
 Prashant Shivpuje
 
-![My project](WhatsApp Image 2026-12-06 at 11.20.57 AM.jpg)
+![My project](Setup.jpeg)
